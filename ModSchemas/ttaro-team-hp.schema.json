@@ -41,6 +41,9 @@
           "optionStyle": "KEY"
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "dropdown",
           "key": "teamHP.healthScale",
@@ -61,6 +64,9 @@
             }
           ],
           "optionStyle": "CUSTOM_TEXT"
+        },
+        {
+          "kind": "divider"
         },
         {
           "kind": "setting",
